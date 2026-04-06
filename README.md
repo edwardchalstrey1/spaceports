@@ -1,5 +1,7 @@
 # Spaceports of the World 2025
 
+See the live website at https://spaceports.vercel.app/
+
 An interactive map application presenting the orbital and suborbital launch sites of the world, updated for 2025. It uses the visual data established by BryceTech to provide a dynamic interface displaying spaceport locations, categorizing them by launch type (Orbital, Suborbital, Ballistic Missile testing, and Proposed sites). 
 
 The web application is built with React, Leaflet, and standard Vite tooling, resulting in a premium glass-morphic dark aesthetic with interactive clustering.
