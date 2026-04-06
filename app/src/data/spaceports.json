@@ -38,8 +38,8 @@
     "name": "Mojave Air and Space Port",
     "description": "Commercial launch site, at airport, inland, first airborne orbital launch in 2021",
     "type": "orbital",
-    "lat": 0,
-    "lng": 0
+    "lat": 35.0594,
+    "lng": -118.1517
   },
   {
     "name": "Spaceport America",
@@ -185,8 +185,8 @@
     "name": "Maine SpacePort Complex",
     "description": "Proposed orbital launch site",
     "type": "proposed",
-    "lat": 0,
-    "lng": 0
+    "lat": 46.9458,
+    "lng": -67.8841
   },
   {
     "name": "Spaceport Nova Scotia",
@@ -262,8 +262,8 @@
     "name": "El Arenosillo",
     "description": "Suborbital launch site and planned orbital site",
     "type": "suborbital",
-    "lat": 0,
-    "lng": 0
+    "lat": 37.0983,
+    "lng": -6.7336
   },
   {
     "name": "Grottaglie Spaceport",
@@ -276,8 +276,8 @@
     "name": "Mura Spaceport",
     "description": "Proposed orbital and suborbital launch facility",
     "type": "proposed",
-    "lat": 0,
-    "lng": 0
+    "lat": 44.1167,
+    "lng": 28.6167
   },
   {
     "name": "Esrange",
@@ -297,15 +297,15 @@
     "name": "And\u00f8ya Space Center",
     "description": "Sounding rocket and orbital launch site",
     "type": "orbital",
-    "lat": 0,
-    "lng": 0
+    "lat": 69.2942,
+    "lng": 16.0208
   },
   {
     "name": "Lang\u00f8nes Peninsula",
     "description": "Proposed launch site",
     "type": "proposed",
-    "lat": 0,
-    "lng": 0
+    "lat": 70.0,
+    "lng": 20.0
   },
   {
     "name": "Spaceport Cornwall",
@@ -339,15 +339,15 @@
     "name": "Spaceport-1",
     "description": "Suborbital site in Scolpaig, N. Uist",
     "type": "suborbital",
-    "lat": 0,
-    "lng": 0
+    "lat": 57.6,
+    "lng": -7.4
   },
   {
     "name": "Sutherland Spaceport",
     "description": "Orbex-managed launch site",
     "type": "proposed",
-    "lat": 0,
-    "lng": 0
+    "lat": 58.5,
+    "lng": -4.5
   },
   {
     "name": "SaxaVord Spaceport",
@@ -381,15 +381,15 @@
     "name": "Jabal Hamzah Facility",
     "description": "Missile testing site",
     "type": "ballistic",
-    "lat": 0,
-    "lng": 0
+    "lat": 35.5,
+    "lng": 51.0
   },
   {
     "name": "Palmachim Airbase",
     "description": "Government launch site",
     "type": "orbital",
-    "lat": 0,
-    "lng": 0
+    "lat": 31.897,
+    "lng": 34.694
   },
   {
     "name": "Qom Space Center",
@@ -430,8 +430,8 @@
     "name": "Dombarovsky Air Base (Yasny)",
     "description": "Military base and launch site of the Dnepr vehicle",
     "type": "orbital",
-    "lat": 0,
-    "lng": 0
+    "lat": 50.8,
+    "lng": 59.5
   },
   {
     "name": "Sary Shagan Missile Range",
@@ -451,8 +451,8 @@
     "name": "Taiyuan Satellite Launch Center",
     "description": "China's primary launch site for polar missions",
     "type": "orbital",
-    "lat": 0,
-    "lng": 0
+    "lat": 38.847,
+    "lng": 111.608
   },
   {
     "name": "Korla Missile Test Complex",
@@ -507,8 +507,8 @@
     "name": "Anheung Missile Range",
     "description": "Missile test site",
     "type": "ballistic",
-    "lat": 0,
-    "lng": 0
+    "lat": 36.683,
+    "lng": 126.133
   },
   {
     "name": "Oita Airport",
@@ -556,8 +556,8 @@
     "name": "Shimojishima",
     "description": "Proposed site on Okinawa",
     "type": "proposed",
-    "lat": 0,
-    "lng": 0
+    "lat": 24.826,
+    "lng": 125.144
   },
   {
     "name": "Jiu Peng Air Base",
@@ -591,8 +591,8 @@
     "name": "Wenchang Satellite Launch Center",
     "description": "China's newest launch site",
     "type": "orbital",
-    "lat": 0,
-    "lng": 0
+    "lat": 19.614,
+    "lng": 110.951
   },
   {
     "name": "Xichang Satellite Launch Center",
@@ -612,8 +612,8 @@
     "name": "Tilla Satellite Launch Center",
     "description": "Missile test site",
     "type": "ballistic",
-    "lat": 0,
-    "lng": 0
+    "lat": 32.9,
+    "lng": 73.4
   },
   {
     "name": "Sonmiani Satellite Launch Center",
@@ -661,8 +661,8 @@
     "name": "Stasiun Peluncuran Roket",
     "description": "Sounding rocket site",
     "type": "suborbital",
-    "lat": 0,
-    "lng": 0
+    "lat": -7.646,
+    "lng": 107.688
   },
   {
     "name": "Morotai Island",
